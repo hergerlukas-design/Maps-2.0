@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^7.6.9",
-    "@capacitor/cli": "^7.6.9",
+    "@capacitor/cli": "^9.2.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/express": "^5.0.6",
     "@types/geojson": "^7946.0.16",
